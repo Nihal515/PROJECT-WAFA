@@ -1,0 +1,22 @@
+{
+  "random_seed": 42,
+  "test_size": null,
+  "sklearn_version": "1.7.2",
+  "python_version": "3.10.12",
+  "backend": "tfidf_lr",
+  "n_train_full": 252,
+  "issue_classes": [
+    "Account_Closure",
+    "App_Technical",
+    "Card_Services",
+    "Fees_Charges",
+    "General_Query",
+    "Loan_Mortgage",
+    "Remittance_Transfer"
+  ],
+  "signal_classes": [
+    "High",
+    "Low",
+    "Medium"
+  ]
+}

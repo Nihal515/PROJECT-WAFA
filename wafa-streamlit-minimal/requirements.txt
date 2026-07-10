@@ -1,0 +1,17 @@
+# ---------------------------------------------------------------------------
+# Project Wafa — Streamlit Cloud deployment requirements
+# ---------------------------------------------------------------------------
+# scikit-learn is PINNED to the exact version the shipped model artefacts
+# (models/m2/*.joblib, models/m3/*.joblib) were trained with, so unpickling
+# is clean and predictions are bit-identical on Streamlit Cloud.
+#
+# The full local/dev stack (FastAPI, pytest, sqlglot, ...) lives in
+# requirements-full.txt and is NOT needed to run the dashboard.
+# ---------------------------------------------------------------------------
+streamlit>=1.49
+plotly>=6.0
+numpy>=2.1
+pandas>=2.2
+scikit-learn==1.7.2
+scipy>=1.14
+joblib>=1.3

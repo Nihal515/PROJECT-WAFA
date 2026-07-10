@@ -1,0 +1,21 @@
+{
+  "random_seed": 42,
+  "test_size": 0.25,
+  "sklearn_version": "1.7.2",
+  "python_version": "3.10.12",
+  "backend": "lr",
+  "auc": 1.0,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "n_train": 180,
+  "n_test": 60,
+  "churn_rate": 0.2875,
+  "brier_calibrated": 0.0148,
+  "excluded_from_model": [
+    "nationality_region",
+    "customer_id",
+    "churned"
+  ]
+}
